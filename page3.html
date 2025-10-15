@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>3 - Space</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body style="background-image: url('bg3.jpg');">
+    <h1 class="small-heading">3 - Space</h1>
+    
+    <div class="toolbar">
+        <input type="color" id="colorPicker" value="#000000"><br><br>
+        <label>Pen Size:</label>
+        <input type="range" id="penSize" min="1" max="20" value="3"><br><br>
+        
+        <label>Pen Effect:</label><br>
+        <button onclick="setEffect('normal')">Normal</button>
+        <button onclick="setEffect('dotted')">Dotted</button>
+        <button onclick="setEffect('calligraphy')">Calligraphy</button>
+        <button onclick="setEffect('spray')">Spray</button><br><br>
+    
+        <button onclick="setTool('pen')">Pen</button>
+        <button onclick="setTool('eraser')">Eraser</button>
+        <button onclick="saveCanvas()">Save</button>
+    </div>
+    
+        
+    
+
+    <canvas id="drawCanvas"></canvas>
+
+    <script src="script.js"></script>
+</body>
+</html>

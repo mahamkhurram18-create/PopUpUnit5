@@ -1,0 +1,111 @@
+body {
+    margin: 0;
+    padding: 0;
+    background-size: cover;
+    background-position: center;
+    font-family: Arial, sans-serif;
+    height: 100vh;
+}
+
+.home-menu {
+    position: fixed;          /* stays at top */
+    top: 0;
+    left: 0;
+    width: 100%;
+    display: flex;            /* horizontal layout */
+    justify-content: center;  /* center the links */
+    gap: 30px;                /* space between tabs */
+    padding: 15px 0;
+    background: rgba(0, 0, 0, 0.3); /* semi-transparent background */
+    z-index: 1000;
+    font-family: 'Cursive', sans-serif; /* cursive font */
+}
+
+.home-menu a {
+    text-decoration: none;
+    color: white;
+    font-size: 22px;
+    transition: color 0.3s, transform 0.3s;
+}
+
+.home-menu a:hover {
+    color: #ffd700;          /* optional hover color */
+    transform: scale(1.1);   /* slight zoom on hover */
+}
+
+
+.small-heading {
+    position: absolute;
+    top: 20px;
+    left: 20px;
+    color: white;
+    font-size: 24px;
+}
+
+.toolbar {
+    position: fixed;
+    right: 20px;
+    top: 20px;
+    background: rgba(255,255,255,0.8);
+    padding: 10px;
+    border-radius: 8px;
+    z-index: 1000;
+}
+
+canvas {
+    position: absolute;
+    top: 0;
+    left: 0;
+}
+
+.text-center {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    width: 100vh;
+    text-align: center;
+    font-size: 14px;
+    color: white;
+    padding: 20px;
+    background: rgba(0,0,0,0.3);
+}
+/* === HOMEPAGE STYLING === */
+body.homepage {
+    margin: 0;
+    padding: 0;
+    height: 100vh;
+    width: 100vw;
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    font-family: "Lucida Handwriting", "Brush Script MT", cursive;
+    color: white;
+}
+
+/* Position the links vertically on the left */
+.homepage-container {
+    position: absolute;
+    top: 50%;
+    left: 8%;
+    transform: translateY(-50%);
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 10px;
+}
+
+/* Style the links */
+.homepage-container a {
+    color: white;
+    text-decoration: none;
+    font-size: 1.3rem;
+    letter-spacing: 1px;
+    transition: 0.3s;
+}
+
+.homepage-container a:hover {
+    text-shadow: 0 0 10px white;
+    transform: translateX(6px);
+}
+
